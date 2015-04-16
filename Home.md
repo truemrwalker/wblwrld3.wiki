@@ -2,9 +2,11 @@
 
 The idea is that it is here where anything you want to know about Webble World 3.0 should end up at some point lets help to make it so.
 
-The most important information for any new project member would probably be to get the system up and running though.
+The most important information for any new Core Development project member would probably be to get the system up and running though.
 
 For information on how to do that, just go [**here**](https://github.com/truemrwalker/wblwrld3/wiki/Project-Setup-and-configuration).
+
+If you just wants to build Webbles and share with the world (and not contribute to the Webble World 3 core platform) than just go to [**Webble World 3 Online**](https://wws.meme.hokudai.ac.jp)
 
 Enjoy your stay!
 
