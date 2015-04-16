@@ -1,31 +1,29 @@
-```
-#!javascript
-
-//============================================================
-// Controllers for [WEBBLE TEMPLATE NAME] for Webble World v3.0 (2013)
-// Created By: [WEBBLE TEMPLATE AUTHOR]
+//============================================================  
+// Controllers for [WEBBLE TEMPLATE NAME] for Webble World v3.0 (2013)  
+// Created By: [WEBBLE TEMPLATE AUTHOR]  
 //============================================================
 
-//============================================================
-// WEBBLE CONTROLLER
-// This is the Main controller for this Webble Template
-// NOTE: This file (with this name) must exist in order for the Webble to load but it
-//       does not require to be a proper angularJS controller. It can work as a simple
-//       javascript function collection file, but the developer would then miss out on
-//       all nice AngularJS developers possibilities.
-//============================================================
-function fundamentalWebbleCtrl($scope, $log, Slot, Enum, cleanupService, gettextCatalog, gettext, dbService) {
-    // $scope is needed for angularjs to work properly and is not recommended to be removed. Slot is a Webble World
-    // available Service and is needed for any form of Slot manipulation inside this template and is not recommended
-    // to be removed.
-    // cleanupService is just a custom service used as an example, but any services needed must be included in
-    // the controller call. If your Webble support multiple languages include gettextCatalog and gettext in your
-    // controller, if not, then they may be removed.
-    // dbService is basically only needed to access API access keys, if such are not needed it can be removed
-    // Try to avoid running any code at the creation of the controller, unless you know it is completely independent
-    // of any of the other files, this is due to file loading order. Instead make your first code calls inside the
-    // coreCall_Init function which will be called as soon as all files including the DOM of the Webble is done loading.
+//============================================================  
+// WEBBLE CONTROLLER  
+// This is the Main controller for this Webble Template  
+// NOTE: This file (with this name) must exist in order for the Webble to load but it  
+//       does not require to be a proper angularJS controller. It can work as a simple  
+//       javascript function collection file, but the developer would then miss out on  
+//       all nice AngularJS developers possibilities.  
+//============================================================  
 
+// $scope is needed for angularjs to work properly and is not recommended to be removed. Slot is a Webble World  
+// available Service and is needed for any form of Slot manipulation inside this template and is not recommended  
+// to be removed.  
+// cleanupService is just a custom service used as an example, but any services needed must be included in  
+// the controller call. If your Webble support multiple languages include gettextCatalog and gettext in your  
+// controller, if not, then they may be removed.  
+// dbService is basically only needed to access API access keys, if such are not needed it can be removed  
+// Try to avoid running any code at the creation of the controller, unless you know it is completely independent  
+// of any of the other files, this is due to file loading order. Instead make your first code calls inside the  
+// coreCall_Init function which will be called as soon as all files including the DOM of the Webble is done loading.  
+
+    function fundamentalWebbleCtrl($scope, $log, Slot, Enum, cleanupService, gettextCatalog, gettext, dbService) {  
     //=== PROPERTIES ===========================================
     //TODO: An object with element-id keys holding arrays of css style names that should be converted to slots
     // These slots will be found by the name format '[TEMPLATE ID]_[ELEMENT NAME]:[CSS ATTRIBUTE NAME]'
@@ -89,29 +87,29 @@ function fundamentalWebbleCtrl($scope, $log, Slot, Enum, cleanupService, gettext
     //TODO: their profile for the Webble to work, and your access keys will not be abused.
     //TODO: The realm could for example be 'google' and the resource could for example be 'map'.
     //TODO: In order to allow others to use the Webble with their own keys, the realm and resource should be declared in the Webble description.
-    //TODO: If there are some crucial dependencies between loading the API and the init of the Webble this code may better serve inside the coreCall_Init function to avoid breaks.
-//    var myAccessKeyForSomething;
-//    dbService.getMyAccessKey(realm, resource).then(
-//        function(returningKey) {
-//            if(returningKey){
-//                var myAccessKeyForSomething = returningKey;
-//                // DO WHAT YOU ARE SUPPOSED TO DO TO ACCESS THE API WITH THE KEYS YOU RETRIEVED.
-//                  // For example:
-//                  var urlPath = "https://maps.googleapis.com/maps/api/js?key=";
-//                  $.getScript( urlPath +  myAccessKeyForSomething)
-//                    .always(function( jqxhr, settings, exception ) {
-//                      // DO WHAT YOU ARE SUPPOSED TO DO TO WHEN THE LIBRARY IS LOADED.
-//                  });
-//            }
-//            else{
-//                $scope.openForm(Enum.aopForms.infoMsg, {title: gettext("No Access Key Found"), content: gettext("There was no key of the specified realm and resource saved in your user profile.")}, null);
-//            }
-//        },
-//        function (err) {
-//            $log.log("ERROR: " + err);
-//        }
-//    );
+    //TODO: If there are some crucial dependencies between loading the API and the init of the Webble this code may better serve inside the coreCall_Init function to avoid breaks.  
 
+    //    var myAccessKeyForSomething;
+    //    dbService.getMyAccessKey(realm, resource).then(
+    //        function(returningKey) {
+    //            if(returningKey){
+    //                var myAccessKeyForSomething = returningKey;
+    //                // DO WHAT YOU ARE SUPPOSED TO DO TO ACCESS THE API WITH THE KEYS YOU RETRIEVED.
+    //                  // For example:
+    //                  var urlPath = "https://maps.googleapis.com/maps/api/js?key=";
+    //                  $.getScript( urlPath +  myAccessKeyForSomething)
+    //                    .always(function( jqxhr, settings, exception ) {
+    //                      // DO WHAT YOU ARE SUPPOSED TO DO TO WHEN THE LIBRARY IS LOADED.
+    //                  });
+    //            }
+    //            else{
+    //                $scope.openForm(Enum.aopForms.infoMsg, {title: gettext("No Access Key Found"), content: gettext("There was no key of the specified realm and resource saved in your user profile.")}, null);
+    //            }
+    //        },
+    //        function (err) {
+    //            $log.log("ERROR: " + err);
+    //        }
+    //    );  
 
 
 
@@ -308,14 +306,14 @@ function fundamentalWebbleCtrl($scope, $log, Slot, Enum, cleanupService, gettext
     // and they contain what ever the developer want them to contain.
     //==========================================================
     // "Public" (accessible outside this controller)
-//    $scope.[CUSTOM NEW METHOD NAME] = function([PARAMETERS]){
-//        [CUSTOM CODE HERE]
-//    }
+    //    $scope.[CUSTOM NEW METHOD NAME] = function([PARAMETERS]){
+    //        [CUSTOM CODE HERE]
+    //    }
 
     // "Private" (accessible only inside this controller)
-//    var [CUSTOM NEW METHOD NAME] = function([PARAMETERS]){
-//        [CUSTOM CODE HERE]
-//    }
+    //    var [CUSTOM NEW METHOD NAME] = function([PARAMETERS]){
+    //        [CUSTOM CODE HERE]
+    //    }
     //==========================================================
 
 
@@ -325,25 +323,23 @@ function fundamentalWebbleCtrl($scope, $log, Slot, Enum, cleanupService, gettext
     // a Webble core function or in any way override Webble core behavior, but the possibility
     // exists as shown below if special circumstance and needs arise.
     //==========================================================
-//    $scope.[NEW METHOD NAME] = $scope.$parent.[PARENT METHOD]   //Assign the Webble core method to a template method caller
-//
-//    $scope.$parent.[PARENT METHOD] = function([PARAMETERS]){    //Assign a new custom method to th Webble Core
-//        [CUSTOM CODE HERE]
-//
-//        $scope.[NEW METHOD NAME]();                             //Call the original function, in order to not break expected behavior
-//
-//        [MORE CUSTOM CODE HERE]
-//    }
+    //    $scope.[NEW METHOD NAME] = $scope.$parent.[PARENT METHOD]   //Assign the Webble core method to a template method caller
+    //
+    //    $scope.$parent.[PARENT METHOD] = function([PARAMETERS]){    //Assign a new custom method to th Webble Core
+    //        [CUSTOM CODE HERE]
+    //
+    //        $scope.[NEW METHOD NAME]();                             //Call the original function, in order to not break expected behavior
+    //
+    //        [MORE CUSTOM CODE HERE]
+    //    }
     //==========================================================
 
 
 
     //=== CTRL MAIN CODE =======================================
 
-}
-//============================================================
+    }
+    //============================================================
 
-// More Controllers may of course be added here if needed
-//============================================================
-
-```
+    // More Controllers may of course be added here if needed
+    //============================================================
