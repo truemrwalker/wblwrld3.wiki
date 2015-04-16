@@ -33,7 +33,7 @@ The Model-View-Controller structure is an essential part of the internal design 
 Parent - Child relationship is how you structure the Webbles together. A child can only have one parent but a parent can have unlimited children. 
 Slots are where a Webble store its properties which can be configured and shared. The name slot is pointing out, that the outside world and other Webbles can plug in to the value for various purposes. 
 
-![webblediagram.png](https://bitbucket.org/repo/axkAa9/images/4050455961-webblediagram.png)
+![Webble Diagram](https://dl.dropboxusercontent.com/u/30313368/images/wblwrld3/webblediagram.png)
 
 **Fig. 1**. *Simplicity is the main focus in Webble design*
 
@@ -74,7 +74,7 @@ When the Webble World 3.0 web site is first loaded the user see a blank work are
 In the top right corner, the user can register and/or login, which is a requirement before one can create and save one’s own Webbles, but not needed for just loading and using Webbles. User accounts can also be linked to social media accounts for easier access and future interaction and sharing of Webbles to the outside world.
 The top menu has five sections; Workspace, Webbles, Edit, View and Help, where Webbles and Edit are the most important. Under ‘Webbles’ the user can open the Webble Browser where one can search for Webbles for specific purposes, like text Webbles, Image Webbles, Chart Webbles, Window Webbles etc. The search is con-ducted upon key words, names, descriptions and developer. When a Webble of inter-est is found the user can load it into the work area via the load button or drag and drop its image.
 
-![webbleBrowser2.png](https://bitbucket.org/repo/axkAa9/images/789864461-webbleBrowser2.png)
+![Webble Browser](https://dl.dropboxusercontent.com/u/30313368/images/wblwrld3/webbleBrowser2.png)
 
 **Fig. 2.** *The Webble Browse and Search interface.*
 
@@ -88,7 +88,7 @@ A workspace can be saved and loaded via the Workspace section in the menu and wi
 ***Webble Configuration.***
 As the requested Webbles are loaded the user can begin configure and shape it to his/her current need and also combine them accordingly. For that the ‘Edit’, Webble pop-up menu or Webble interaction balls are invoked.
 
-![wblwrld3.png](https://bitbucket.org/repo/axkAa9/images/1879798705-wblwrld3.png)
+![Webble World 3](https://dl.dropboxusercontent.com/u/30313368/images/wblwrld3/wblwrld3.png)
 
 **Fig. 3.** *Webble World 3.0 Web Interface, with a few different Webbles loaded.*
 
@@ -119,7 +119,7 @@ In the earlier stages of Webble World 3.0, it will be more common that Webble us
 The best way to fully understand the content of this paper is of course by personal experience and by visiting Webble World 3, and maybe even the older previous ve-sion of 2.5, and there load interesting Webbles that tickles ones curiosity and use them and maybe even break them apart to see how they were put together. 
 Since the new version is still very young it does not yet has a large amount of Webbles, especially of the more complex kind, but such can be found and experimented with in the 2.5 version just for reference and understanding. There are all form of widgets, applications, editors, tools and games available; all accessible online by googling Webble World.
  
-![appmix2.jpg](https://bitbucket.org/repo/axkAa9/images/4001262584-appmix2.jpg)
+![Webble World 2 App Mix](https://dl.dropboxusercontent.com/u/30313368/images/wblwrld3/appmix2.jpg)
 
 **Fig. 4.** *A Multiple range of applications created for Webble World 2.5, soon to hopefully be available also in 3.0*
 
