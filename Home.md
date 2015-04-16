@@ -4,7 +4,7 @@ The idea is that it is here where anything you want to know about Webble World 3
 
 The most important information for any new project member would probably be to get the system up and running though.
 
-For information on how to do that, just go [**here**](https://bitbucket.org/mkuwahara/wblwrld3/wiki/Project%20Setup%20and%20configuration).
+For information on how to do that, just go [**here**](https://github.com/truemrwalker/wblwrld3/wiki/Project-Setup-and-configuration).
 
 Enjoy your stay!
 
