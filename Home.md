@@ -14,6 +14,6 @@ Best Regards/
 The Webble World 3 development team
 
 ### Available Docs ###
-* Developing Webble Template: [README](https://github.com/truemrwalker/wblwrld3/blob/master/app/data/WebbleDevPack_Unpacked/README.md)
+* Developing Webble Template: [API README](https://github.com/truemrwalker/wblwrld3/blob/master/app/data/WebbleDevPack_Unpacked/README.md)
 * Developing Webble Template: [Template Controller with many comments](https://github.com/truemrwalker/wblwrld3/blob/master/app/data/WebbleDevPack_Unpacked/controllers.js)
 * Webble World Explained: [Official Paper](https://github.com/truemrwalker/wblwrld3/wiki/Webble-World-3.0---In-the-Borderland-between-Being-a-User-or-a-Developer)
