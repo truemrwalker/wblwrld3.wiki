@@ -3,11 +3,15 @@ The following steps must be followed in order to run and develop for Webble Worl
 (**NOTE:** If you just want to create Webbles and Webble Templates you do **NOT** need any of these, just go to Webble World 3.0 Online and start developing. This is for Core Platform and Server Side ONLY.)
 
 The text below is deprecated and sort of out of date and should not be followed, instead go to this link:
+
 [Webble World Server Setup](https://github.com/truemrwalker/wblwrld3/blob/master/serverside/README.md)
+
 ...and follow the instructions there
 
 ================================================
+
 DEPRECATED TEXT BELOW! DO NOT READ ANY FURTHER!!
+
 ================================================
 
 Installation of Essential Programs
