@@ -8,10 +8,12 @@ The text below is deprecated and sort of out of date and should not be followed,
 
 ...and follow the instructions there
 
-#############################
+################################
+
 ===
 DEPRECATED TEXT BELOW! DO NOT READ ANY FURTHER!!
-#############################
+
+#################################
 
 Installation of Essential Programs
 ===================================
