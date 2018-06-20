@@ -2,6 +2,6 @@
 
 To install your own localhost version of Webble World, go to this link:
 
-[Webble World Server Setup](https://github.com/truemrwalker/wblwrld3/blob/master/serverside/README.md)
+[Webble World Server Setup](https://github.com/truemrwalker/wblwrld3/tree/master/setup)
 
 ...and follow the instructions there.
